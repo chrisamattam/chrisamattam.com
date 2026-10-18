@@ -8,7 +8,7 @@ Live at **[chrisamattam.com](https://chrisamattam.com)**.
 
 ## What makes this different
 
-The site maintains itself. Three autonomous agents run on a daily schedule and keep content current — books, project statuses, and running data — without manual edits. A fourth agent powers a real-time AI chatbot that answers questions about the site and the work behind it.
+The site maintains itself. Three autonomous agents run on a daily schedule and keep content current — books, project statuses, and running data — without manual edits.
 
 All agents follow one design rule: **judgment work lives in Markdown instruction files; correctness-critical logic lives in tested TypeScript**. The agent reads prose instructions at runtime; the TypeScript CLI handles the atomic write and never breaks.
 
@@ -72,21 +72,6 @@ A Claude Code cloud routine that runs daily. It dispatches the three sub-agents 
 
 ---
 
-### 5 · AI Chatbot
-`app/api/chat/route.ts` · `lib/chatPrompt.ts` · `lib/llm.ts`
-
-**Trigger:** real-time, on every user message at `/chat`.
-
-**What it does:**
-1. At build time, `automation/compile-knowledge.ts` (run via `prebuild`) compiles all site content — projects, posts, reading list, timeline — into a single `data/site-knowledge.md` document (~3K tokens).
-2. On each chat turn, the full knowledge document is injected into the LLM system prompt (no RAG — the corpus is small enough to fit in context).
-3. The route streams a response from Cerebras (`gpt-oss-120b`) using the OpenAI-compatible SDK.
-4. Server-side guards: 6 messages/minute rate limit, 20-turn session cap, fails closed if the knowledge file is missing.
-
-The LLM provider and model are configurable via `LLM_BASE_URL`, `LLM_API_KEY`, and `LLM_MODEL` environment variables.
-
----
-
 ## Local development
 
 ```bash
@@ -94,7 +79,6 @@ npm run dev          # dev server (webpack) at localhost:3000
 npm test             # vitest — automation helpers only
 npm run keeper:health          # run health check locally
 npm run keeper:health -- --dry-run  # dry run (no writes)
-npm run compile-knowledge      # regenerate chatbot knowledge base
 ```
 
 Build is pinned to **webpack** (`--webpack` in `vercel.json`) — do not switch to Turbopack.
@@ -102,13 +86,6 @@ Build is pinned to **webpack** (`--webpack` in `vercel.json`) — do not switch 
 ## Deployment
 
 Merges to `main` auto-deploy via the Vercel GitHub App. Manual deploy: `vercel --prod` from the repo root.
-
-Environment variables required in `.env.local` (never committed):
-- `LLM_API_KEY` — API key for the chatbot's LLM provider
-- `LLM_BASE_URL` — provider base URL (defaults to Cerebras)
-- `LLM_MODEL` — model name (defaults to `gpt-oss-120b`)
-
----
 
 ## Repo structure
 
@@ -122,12 +99,11 @@ automation/       → agent instruction files + deterministic CLIs + tested help
   add-book.ts         ← Tested CLI: writes to data/library.ts
   add-run.ts          ← Tested CLI: writes to data/runs.ts
   check-health.ts     ← Tested CLI: --list and --apply modes
-  compile-knowledge.ts← Builds chatbot knowledge base (runs at build time)
   lib/                ← Pure, unit-tested helper functions
   config.ts           ← Tunables: Gmail queries, thresholds, Takeout config
 components/       → shared React components
 content/          → MDX files (projects, posts, hikes, milestones)
 data/             → typed data arrays (library, runs, journey, shelf, health-state)
-lib/              → chatbot client (llm, chatPrompt, knowledge)
+lib/              → shared content and timeline helpers
 public/           → static assets (book covers, images)
 ```

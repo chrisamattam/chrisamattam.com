@@ -4,12 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
-    "prebuild": "tsx automation/compile-knowledge.ts",
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "compile-knowledge": "tsx automation/compile-knowledge.ts",
     "keeper:health": "tsx automation/check-health.ts",
     "keeper:add-book": "tsx automation/add-book.ts"
   },
@@ -27,7 +25,6 @@
     "next": "16.2.9",
     "next-contentlayer2": "^0.5.8",
     "next-themes": "^0.4.6",
-    "openai": "^6.45.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "shadcn": "^4.11.0",
