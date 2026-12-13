@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     default: "Chris Mattam — Product Manager",
     template: "%s · Chris Mattam",
   },
-  description: "Product manager building AI-native fintech products. Based in Bengaluru.",
-  keywords: ["Chris Mattam", "Product Manager", "fintech", "AI", "Bengaluru", "Butter Money", "BITS Pilani"],
+  description: "Associate Product Manager at Livspace. Based in Bengaluru.",
+  keywords: ["Chris Mattam", "Product Manager", "fintech", "AI", "Bengaluru", "Livspace", "Butter Money", "BITS Pilani"],
   authors: [{ name: "Chris Mattam", url: "https://chrisamattam-com.vercel.app" }],
   creator: "Chris Mattam",
   openGraph: {
     title: "Chris Mattam",
-    description: "Product manager building AI-native fintech products.",
+    description: "Associate Product Manager at Livspace.",
     url: "https://chrisamattam-com.vercel.app",
     siteName: "Chris Mattam",
     locale: "en_IN",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "Chris Mattam",
-    description: "Product manager building AI-native fintech products.",
+    description: "Associate Product Manager at Livspace.",
   },
 };
 

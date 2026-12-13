@@ -12,6 +12,15 @@ export type Milestone = {
 // Reverse chronological — most recent first
 export const journey: Milestone[] = [
   {
+    period: "Present",
+    title: "Associate Product Manager",
+    org: "Livspace",
+    description: "I work on online payments, order fulfillment, and in-store retail operations. I also use AI to help internal teams save time on routine tasks.",
+    linkedin: "https://www.linkedin.com/company/livspace/",
+    website: "https://www.livspace.com/in",
+    logo: "/images/orgs/livspace.png",
+  },
+  {
     period: "Jul 2025 – May 2026",
     title: "Associate Product Manager",
     org: "Butter Money",
