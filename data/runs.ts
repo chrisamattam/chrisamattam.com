@@ -66,4 +66,73 @@ export const runsByMonth: MonthSummary[] = [
       { date: "2026-06-23", distanceKm: 5.01, paceMinPerKm: "6:48", durationMmSs: "34:05" },
     ],
   },
+  {
+    month: "July 2026",
+    totalDistanceKm: 9.44,
+    medianPace: "7:07",
+    runCount: 3,
+    totalTime: "1:12:57",
+    runs: [
+      { date: "2026-07-10", distanceKm: 3.44, paceMinPerKm: "6:23", durationMmSs: "21:55" },
+      { date: "2026-07-14", distanceKm: 3.16, paceMinPerKm: "7:07", durationMmSs: "22:28" },
+      { date: "2026-07-21", distanceKm: 2.85, paceMinPerKm: "10:02", durationMmSs: "28:34" },
+    ],
+  },
+  {
+    month: "August 2026",
+    totalDistanceKm: 5.98,
+    medianPace: "7:34",
+    runCount: 2,
+    totalTime: "44:47",
+    runs: [
+      { date: "2026-08-15", distanceKm: 0.82, paceMinPerKm: "7:40", durationMmSs: "6:16" },
+      { date: "2026-08-30", distanceKm: 5.16, paceMinPerKm: "7:28", durationMmSs: "38:31" },
+    ],
+  },
+  {
+    month: "September 2026",
+    totalDistanceKm: 8.46,
+    medianPace: "6:54",
+    runCount: 2,
+    totalTime: "58:55",
+    runs: [
+      { date: "2026-09-06", distanceKm: 5.12, paceMinPerKm: "7:14", durationMmSs: "37:05" },
+      { date: "2026-09-20", distanceKm: 3.33, paceMinPerKm: "6:33", durationMmSs: "21:50" },
+    ],
+  },
+  {
+    month: "October 2026",
+    totalDistanceKm: 2.27,
+    medianPace: "6:12",
+    runCount: 1,
+    totalTime: "14:04",
+    runs: [
+      { date: "2026-10-17", distanceKm: 2.27, paceMinPerKm: "6:12", durationMmSs: "14:04" },
+    ],
+  },
+  {
+    month: "November 2026",
+    totalDistanceKm: 20.18,
+    medianPace: "7:25",
+    runCount: 3,
+    totalTime: "2:37:08",
+    runs: [
+      { date: "2026-11-15", distanceKm: 10.02, paceMinPerKm: "8:16", durationMmSs: "1:22:54" },
+      { date: "2026-11-22", distanceKm: 5.02, paceMinPerKm: "7:11", durationMmSs: "36:08" },
+      { date: "2026-11-29", distanceKm: 5.14, paceMinPerKm: "7:25", durationMmSs: "38:06" },
+    ],
+  },
+  {
+    month: "December 2026",
+    totalDistanceKm: 15.65,
+    medianPace: "7:16",
+    runCount: 4,
+    totalTime: "1:57:26",
+    runs: [
+      { date: "2026-12-02", distanceKm: 5.06, paceMinPerKm: "7:17", durationMmSs: "36:49" },
+      { date: "2026-12-04", distanceKm: 0.89, paceMinPerKm: "6:39", durationMmSs: "5:57" },
+      { date: "2026-12-04", distanceKm: 4.50, paceMinPerKm: "8:14", durationMmSs: "37:05" },
+      { date: "2026-12-06", distanceKm: 5.19, paceMinPerKm: "7:14", durationMmSs: "37:35" },
+    ],
+  },
 ];
