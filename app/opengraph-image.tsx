@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Chris Mattam — Product manager and builder in fintech and AI";
+export const alt = "Chris Mattam — Associate Product Manager at Livspace";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -28,7 +28,7 @@ export default function OgImage() {
             </svg>
           </div>
           <div style={{ fontSize: 26, color: "#57544D", letterSpacing: "0.06em" }}>
-            PRODUCT · BUILDER · FINTECH · AI
+            PRODUCT · E-COMMERCE · FINTECH · AI
           </div>
         </div>
 
@@ -52,7 +52,7 @@ export default function OgImage() {
               maxWidth: 900,
             }}
           >
-            Product manager and builder, working on AI-native fintech products.
+            Associate Product Manager at Livspace.
           </div>
         </div>
 

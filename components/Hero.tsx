@@ -100,7 +100,7 @@ export default function Hero() {
                 I would like to think of myself as a builder but deep inside I would still like to think that I am a child at heart - curious, non judgmental and hungry to learn.
               </p>
               <p style={{ fontSize: 17, lineHeight: 1.75, color: "var(--text-secondary)", margin: "0 0 1.15rem" }}>
-                I have been working as a Product Manager at an early-stage fintech called Butter Money. Our goal was to simplify a small but highly difficult and frictional part of the path to home ownership in India: Home Loans.
+                I’m an Associate Product Manager at Livspace, where I work on how people shop for furniture and home décor. Before that, I worked at Butter Money to make it easier to get a home loan in India.
               </p>
               <p style={{ fontSize: 17, lineHeight: 1.75, color: "var(--text-secondary)", margin: 0 }}>
                 This website is a culmination of my learnings from building and from life. I would love to connect and discuss anything: my email and LinkedIn are open.
